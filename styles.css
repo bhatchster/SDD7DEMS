@@ -459,3 +459,7 @@ a:hover {
     text-align: center;
   }
 }
+
+#featured-event .featured-event {
+  margin-top: 0;
+}
