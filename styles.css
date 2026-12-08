@@ -201,12 +201,6 @@ a:hover {
   text-decoration: none;
 }
 
-.btn-disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-  pointer-events: none;
-}
-
 /* Sections */
 .section {
   padding: 80px 24px;
@@ -218,45 +212,13 @@ a:hover {
 
 /* About */
 .about-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 48px;
-  align-items: start;
-  margin-top: 2rem;
+  max-width: 760px;
+  margin: 2rem auto 0;
 }
 
 .about-text p {
   margin-bottom: 1rem;
   color: var(--gray);
-}
-
-.about-stats {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.stat {
-  background: var(--blue-light);
-  border-radius: 10px;
-  padding: 20px;
-  text-align: center;
-}
-
-.stat-number {
-  display: block;
-  font-size: 2rem;
-  font-weight: 800;
-  color: var(--blue);
-}
-
-.stat-label {
-  display: block;
-  color: var(--navy);
-  font-weight: 600;
-  font-size: 0.9rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 /* Platform */
@@ -279,73 +241,122 @@ a:hover {
   font-size: 0.95rem;
 }
 
-/* Events */
-.events-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  max-width: 760px;
-  margin: 0 auto;
-}
-
-.event-card {
-  display: flex;
-  gap: 24px;
+/* Endorsement Process */
+.endorsement-announcement {
+  max-width: 700px;
+  margin: 2rem auto 0;
   background: var(--white);
   border-radius: 10px;
-  padding: 20px;
+  padding: 32px;
+  text-align: center;
   box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-top: 4px solid var(--blue);
+}
+
+.endorsement-announcement p {
+  color: var(--gray);
+  margin-top: 12px;
+}
+
+.endorsement-announcement p:first-child {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+/* Events */
+.recurring-meeting {
+  max-width: 600px;
+  margin: 2rem auto 0;
+  background: var(--white);
+  border-radius: 10px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-top: 4px solid var(--blue);
+}
+
+.recurring-meeting p {
+  color: var(--gray);
+  margin-top: 6px;
+}
+
+/* Featured event */
+.featured-event {
+  max-width: 900px;
+  margin: 2rem auto 0;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-top: 4px solid var(--blue);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  padding: 32px;
   align-items: center;
 }
 
-.event-date {
-  background: var(--navy);
-  color: var(--white);
-  border-radius: 8px;
-  padding: 12px 18px;
-  text-align: center;
-  min-width: 80px;
-}
-
-.event-month {
+.featured-event-flyer {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
   display: block;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
-.event-day {
-  display: block;
-  font-size: 1.6rem;
-  font-weight: 800;
-}
-
-.event-details p {
+.featured-event-details p {
   color: var(--gray);
-  font-size: 0.9rem;
-  margin-top: 2px;
+  margin-top: 8px;
 }
 
-/* Get Involved / Form placeholder */
-.form-placeholder {
-  max-width: 700px;
+.featured-event-details h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0;
+}
+
+.featured-event-label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--blue) !important;
+  margin-top: 0 !important;
+}
+
+.featured-event-sub {
+  font-weight: 600;
+  color: var(--navy) !important;
+}
+
+.featured-event-hosts {
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.featured-event .btn {
+  margin-top: 16px;
+  display: inline-block;
+}
+
+@media (max-width: 680px) {
+  .featured-event {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
+
+/* Get Involved / Form embed */
+.form-embed {
+  max-width: 760px;
   margin: 0 auto;
   background: var(--white);
-  border: 2px dashed var(--blue);
   border-radius: 10px;
-  padding: 36px;
-  text-align: center;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
 }
 
-.form-placeholder pre {
-  background: var(--gray-light);
+.form-embed iframe {
+  display: block;
+  width: 100%;
   border-radius: 6px;
-  padding: 14px;
-  text-align: left;
-  overflow-x: auto;
-  font-size: 0.82rem;
-  margin: 16px 0;
-  color: var(--gray-dark);
 }
 
 /* Footer */
